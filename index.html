@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Double Axel</title>
+<meta name="claude:search" content="Double Axel is a 3D arcade game built with three.js. You steer a small fox skating on a frozen lake with one button that switches which way it turns, or pick Drive controls for WASD, arrow keys, mouse or finger; every star you collect adds a copy of you that repeats your exact path, and you must not run into it. Ring the bell to freeze the copies and smash them for a growing chain score. Snowy low-poly scene with sunrise, day, dusk and aurora skies, unlockable skaters and a saved best score. Similar in spirit to Snake.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Shrikhand&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="view" aria-label="Frozen lake where you skate"></canvas>
+
+<main id="title">
+  <div>
+    <h1>Double<br>Axel</h1>
+    <p>Every star you grab adds a past you to the ice, skating the same line you did. Don’t trip over yourself.</p>
+  </div>
+  <div class="foot">
+    <div class="pick"><div id="cast"></div><div id="who">Lacing up…</div></div>
+    <button class="go" id="start" disabled>Loading</button>
+  </div>
+</main>
+
+<div id="hud" hidden>
+  <div id="flash"></div>
+  <div id="pops"></div>
+  <div id="tag" hidden><span></span></div>
+  <div id="left"><b id="count">0</b><span id="countl">doubles</span><div id="life">Scarf on</div></div>
+  <div id="mid"><div id="score">0</div><div id="bar"><i></i></div><div id="mult"></div></div>
+  <div id="right">
+    <button id="mute" aria-label="Sound on or off"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path id="waves" d="M15.5 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/></svg></button>
+    <button id="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
+  </div>
+  <div id="big" aria-live="polite"></div>
+  <div id="hint" style="opacity:0"></div>
+</div>
+
+<div class="sheet" id="over" hidden><div class="card">
+  <h2 id="why"></h2>
+  <div id="final">0</div><div id="bestl"></div>
+  <div class="facts"><div><b id="fstars"></b>stars</div><div><b id="fchain"></b>best smash chain</div><div><b id="fround"></b>rounds</div></div>
+  <div id="next"></div>
+  <button class="go" id="again">Again</button>
+  <button class="plain" id="home">Change skater</button>
+</div></div>
+<div class="sheet" id="paused" hidden><div class="card">
+  <h2>Paused</h2>
+  <div class="seg" role="group" aria-label="Controls"><button id="cclassic">Classic</button><button id="cfollow">Drive</button></div>
+  <p id="chelp"></p>
+  <button class="go" id="resume">Keep skating</button>
+  <button class="plain" id="quit">End this run</button>
+</div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
