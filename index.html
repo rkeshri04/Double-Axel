@@ -15,10 +15,14 @@
 <main id="title">
   <div>
     <h1>Double<br>Axel</h1>
-    <p>Every star you grab adds a past you to the ice, skating the same line you did. Don’t trip over yourself.</p>
+    <p>Every star adds a past you to the ice. Choose your rink and skate your way.</p>
   </div>
   <div class="foot">
-    <div class="pick"><div id="cast"></div><div id="who">Lacing up…</div></div>
+    <div class="pick">
+      <div id="cast"></div><div id="who">Lacing up…</div>
+      <div class="setting"><span>Skate mode</span><div class="seg" role="group" aria-label="Skate mode"><button data-skate-mode="challenge">Challenge</button><button data-skate-mode="relaxed">Relaxed</button></div></div>
+      <div class="setting"><span>Rink size</span><div class="seg three" role="group" aria-label="Rink size"><button data-rink-size="small">Small</button><button data-rink-size="standard">Standard</button><button data-rink-size="big">Big</button></div></div>
+    </div>
     <button class="go" id="start" disabled>Loading</button>
   </div>
 </main>
@@ -47,6 +51,8 @@
 </div></div>
 <div class="sheet" id="paused" hidden><div class="card">
   <h2>Paused</h2>
+  <div class="setting"><span>Skate mode</span><div class="seg" role="group" aria-label="Skate mode"><button data-skate-mode="challenge">Challenge</button><button data-skate-mode="relaxed">Relaxed</button></div></div>
+  <div class="setting"><span>Rink size</span><div class="seg three" role="group" aria-label="Rink size"><button data-rink-size="small">Small</button><button data-rink-size="standard">Standard</button><button data-rink-size="big">Big</button></div></div>
   <div class="seg" role="group" aria-label="Controls"><button id="cclassic">Classic</button><button id="cfollow">Drive</button></div>
   <p id="chelp"></p>
   <button class="go" id="resume">Keep skating</button>

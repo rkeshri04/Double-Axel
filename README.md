@@ -21,7 +21,10 @@ A 3D low-poly arcade ice-skating game built with Three.js. Every star you collec
 - **Procedural Web Audio music box:** Every active double adds another note to the looping soundtrack, alongside synthesized skating scrapes, star chimes, bell rings, and smash bursts.
 - **5 dynamic sky palettes:** Cycles through sunrise, bright day, golden afternoon, dusk, and an aurora borealis night sky (with glowing green bands and a warm skater light) across rounds and runs.
 - **6 unlockable skaters:** Collect stars across runs to unlock new low-poly characters—including a Zamboni-style ice resurfacer—each with a flowing scarf.
-- **Persistent progress:** Best score, total stars, selected skater, run count, audio mute, and control preference are saved automatically in `localStorage`.
+- **Relaxed skating:** Choose Relaxed mode to make doubles harmless and remove thin-ice holes, while keeping stars, bells, and unlocks.
+- **Choose your rink:** Pick Small, Standard, or Big before a run or from the Pause menu. Resizing during a run keeps your current skate going.
+- **Separate bests:** Challenge and Relaxed runs keep their own high scores.
+- **Persistent progress:** Challenge and Relaxed best scores, rink size, skate mode, total stars, selected skater, run count, audio mute, and control preference are saved automatically in `localStorage`.
 - **Two control schemes:** One-button **Classic** turning or free-form **Drive** controls (keyboard, mouse, or touch), switchable anytime from the Pause menu.
 
 ## How to Play
@@ -36,10 +39,11 @@ A 3D low-poly arcade ice-skating game built with Three.js. Every star you collec
 4. **Use your scarf:** Your scarf absorbs one collision with a double or a thin-ice hole and gives brief invincibility. Finish a bell round to earn it back.
 5. **Watch for thin ice:** Starting in round 4, cracked ice holes appear on the lake (up to 3 per round).
 6. **Stay off the snowbank?** You can't fall off—the snowbank bounces you back onto the ice (or lets you slide along it when driving with keys).
+7. **Choose your pace:** Switch between Challenge and Relaxed, and resize the rink from the title screen or Pause menu. In Relaxed mode doubles are harmless and thin-ice holes are removed; stars, bells, and unlock progress still work.
 
 ## Controls
 
-Switch between **Classic** and **Drive** anytime from the **Pause** menu (`P` or `Esc`).
+Switch between **Classic** and **Drive**, choose **Challenge** or **Relaxed**, and resize the rink anytime from the **Pause** menu (`P` or `Esc`).
 
 | Mode | Action | Input |
 | :--- | :--- | :--- |
